@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1738
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SketchEditor", "SketchEditor.vcxproj", "{2C32B774-7C5F-4287-B35C-843A9A46A498}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C32B774-7C5F-4287-B35C-843A9A46A498}.Debug|x86.ActiveCfg = Debug|Win32
+		{2C32B774-7C5F-4287-B35C-843A9A46A498}.Debug|x86.Build.0 = Debug|Win32
+		{2C32B774-7C5F-4287-B35C-843A9A46A498}.Release|x86.ActiveCfg = Release|Win32
+		{2C32B774-7C5F-4287-B35C-843A9A46A498}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {814B0BA4-F937-4F99-A922-221C67E5BBBB}
+	EndGlobalSection
+EndGlobal
