@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34407.89
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "common", "common\common.vcxproj", "{F9EA13ED-E76A-38F6-8176-3F299FAB4013}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "meshlab", "meshlab\meshlab.vcxproj", "{56BC3BD3-0DB6-3E2B-8E76-A12E5BCC3EC3}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013} = {F9EA13ED-E76A-38F6-8176-3F299FAB4013}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "io_base", "meshlabplugins\io_base\io_base.vcxproj", "{88FDCA57-92A9-3E88-BBF5-DA2A21020216}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013} = {F9EA13ED-E76A-38F6-8176-3F299FAB4013}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "filter_meshing", "meshlabplugins\filter_meshing\filter_meshing.vcxproj", "{D744351A-BA6B-34CB-A641-9583F8DBE28A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013} = {F9EA13ED-E76A-38F6-8176-3F299FAB4013}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013}.Debug|x64.ActiveCfg = Debug|x64
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013}.Debug|x64.Build.0 = Debug|x64
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013}.Release|x64.ActiveCfg = Release|x64
+		{F9EA13ED-E76A-38F6-8176-3F299FAB4013}.Release|x64.Build.0 = Release|x64
+		{56BC3BD3-0DB6-3E2B-8E76-A12E5BCC3EC3}.Debug|x64.ActiveCfg = Debug|x64
+		{56BC3BD3-0DB6-3E2B-8E76-A12E5BCC3EC3}.Debug|x64.Build.0 = Debug|x64
+		{56BC3BD3-0DB6-3E2B-8E76-A12E5BCC3EC3}.Release|x64.ActiveCfg = Release|x64
+		{56BC3BD3-0DB6-3E2B-8E76-A12E5BCC3EC3}.Release|x64.Build.0 = Release|x64
+		{88FDCA57-92A9-3E88-BBF5-DA2A21020216}.Debug|x64.ActiveCfg = Debug|x64
+		{88FDCA57-92A9-3E88-BBF5-DA2A21020216}.Debug|x64.Build.0 = Debug|x64
+		{88FDCA57-92A9-3E88-BBF5-DA2A21020216}.Release|x64.ActiveCfg = Release|x64
+		{88FDCA57-92A9-3E88-BBF5-DA2A21020216}.Release|x64.Build.0 = Release|x64
+		{D744351A-BA6B-34CB-A641-9583F8DBE28A}.Debug|x64.ActiveCfg = Debug|x64
+		{D744351A-BA6B-34CB-A641-9583F8DBE28A}.Debug|x64.Build.0 = Debug|x64
+		{D744351A-BA6B-34CB-A641-9583F8DBE28A}.Release|x64.ActiveCfg = Release|x64
+		{D744351A-BA6B-34CB-A641-9583F8DBE28A}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

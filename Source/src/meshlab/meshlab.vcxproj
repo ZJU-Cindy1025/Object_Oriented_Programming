@@ -1,0 +1,284 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{56BC3BD3-0DB6-3E2B-8E76-A12E5BCC3EC3}</ProjectGuid>
+    <RootNamespace>meshlab</RootNamespace>
+    <Keyword>QtVS_v304</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformMinVersion>10.0.22621.0</WindowsTargetPlatformMinVersion>
+    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <PlatformToolset>v143</PlatformToolset>
+    <OutputDirectory>..\distrib\</OutputDirectory>
+    <ATLMinimizesCRunTimeLibraryUsage>false</ATLMinimizesCRunTimeLibraryUsage>
+    <CharacterSet>NotSet</CharacterSet>
+    <ConfigurationType>Application</ConfigurationType>
+    <IntermediateDirectory>release\</IntermediateDirectory>
+    <PrimaryOutput>meshlab</PrimaryOutput>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <PlatformToolset>v143</PlatformToolset>
+    <OutputDirectory>..\distrib\</OutputDirectory>
+    <ATLMinimizesCRunTimeLibraryUsage>false</ATLMinimizesCRunTimeLibraryUsage>
+    <CharacterSet>NotSet</CharacterSet>
+    <ConfigurationType>Application</ConfigurationType>
+    <IntermediateDirectory>debug\</IntermediateDirectory>
+    <PrimaryOutput>meshlab</PrimaryOutput>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />
+  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <QtInstall>Qt</QtInstall>
+    <QtModules>core;xml;opengl;network;gui;script;xmlpatterns;widgets</QtModules>
+  </PropertyGroup>
+  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <QtInstall>Qt</QtInstall>
+    <QtModules>core;xml;opengl;network;gui;script;xmlpatterns;widgets</QtModules>
+  </PropertyGroup>
+  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">
+    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />
+  </Target>
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" />
+    <Import Project="$(QtMsBuild)\Qt.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">..\distrib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Meshware4696</TargetName>
+    <IgnoreImportLibrary Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</IgnoreImportLibrary>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">..\distrib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">meshlab</TargetName>
+    <IgnoreImportLibrary Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</IgnoreImportLibrary>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>.;..;..\..;/include;../../../vcglib;../../../vcglib/glew-2.1.0/include;..\external;..\external\jhead-2.95;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtOpenGL;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtWidgets;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtGui;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtANGLE;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtXml;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtXmlPatterns;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtNetwork;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtScript;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtCore;release;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>-Zc:rvalueCast -Zc:inline -Zc:strictStrings -Zc:throwingNew -Zc:referenceBinding -Zc:__cplusplus -w34100 -w34189 -w44996 -w44456 -w44457 -w44458 %(AdditionalOptions)</AdditionalOptions>
+      <AssemblerListingLocation>release\</AssemblerListingLocation>
+      <BrowseInformation>false</BrowseInformation>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <DisableSpecificWarnings>4577;4467;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ObjectFileName>release\</ObjectFileName>
+      <Optimization>MaxSpeed</Optimization>
+      <PreprocessorDefinitions>_WINDOWS;UNICODE;_UNICODE;WIN32;_ENABLE_EXTENDED_ALIGNED_STORAGE;WIN64;QT_DISABLE_DEPRECATED_BEFORE=0x000000;NOMINMAX;NDEBUG;QT_NO_DEBUG;_SILENCE_STDEXT_HASH_DEPRECATION_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessToFile>false</PreprocessToFile>
+      <ProgramDataBaseFileName>
+      </ProgramDataBaseFileName>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <WarningLevel>Level3</WarningLevel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>"D:\Other Program Files\Qt\Library\lib\Qt5OpenGL_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5Widgets_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5Gui_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5Xml_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5XmlPatterns_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5Network_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5Script_conda.lib";"D:\Other Program Files\Qt\Library\lib\Qt5Core_conda.lib";"D:\Other Program Files\Qt\Library\lib\qtmain_conda.lib";shell32.lib;common.lib;3ds.lib;bz2.lib;jhead.lib;levmar.lib;muparser.lib;openctm.lib;ssynth.lib;OpenGL32.lib;glu32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib;../libs;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>"/MANIFESTDEPENDENCY:type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' publicKeyToken='6595b64144ccf1df' language='*' processorArchitecture='*'" %(AdditionalOptions)</AdditionalOptions>
+      <DataExecutionPrevention>true</DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreImportLibrary>true</IgnoreImportLibrary>
+      <LinkIncremental>false</LinkIncremental>
+      <OptimizeReferences>true</OptimizeReferences>
+      <OutputFile>$(OutDir)\Meshware4696.exe</OutputFile>
+      <RandomizedBaseAddress>true</RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Link>
+    <Midl>
+      <DefaultCharType>Unsigned</DefaultCharType>
+      <EnableErrorChecks>None</EnableErrorChecks>
+      <WarningLevel>0</WarningLevel>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_WINDOWS;UNICODE;_UNICODE;WIN32;_ENABLE_EXTENDED_ALIGNED_STORAGE;WIN64;QT_DISABLE_DEPRECATED_BEFORE=0x000000;NOMINMAX;NDEBUG;QT_NO_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <QtMoc>
+      <CompilerFlavor>msvc</CompilerFlavor>
+      <Include>./$(Configuration)/moc_predefs.h</Include>
+      <ExecutionDescription>Moc'ing %(Identity)...</ExecutionDescription>
+      <DynamicSource>output</DynamicSource>
+      <QtMocDir>$(Configuration)</QtMocDir>
+      <QtMocFileName>moc_%(Filename).cpp</QtMocFileName>
+    </QtMoc>
+    <QtRcc>
+      <InitFuncName>meshlab</InitFuncName>
+      <Compression>default</Compression>
+      <ExecutionDescription>Rcc'ing %(Identity)...</ExecutionDescription>
+      <QtRccDir>$(Configuration)</QtRccDir>
+      <QtRccFileName>qrc_%(Filename).cpp</QtRccFileName>
+    </QtRcc>
+    <QtUic>
+      <ExecutionDescription>Uic'ing %(Identity)...</ExecutionDescription>
+      <QtUicDir>$(ProjectDir)</QtUicDir>
+      <QtUicFileName>ui_%(Filename).h</QtUicFileName>
+    </QtUic>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>.;..;..\..;/include;..\external\jhead-2.95;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtOpenGL;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtWidgets;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtGui;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtANGLE;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtXml;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtXmlPatterns;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtNetwork;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtScript;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\include\qt\QtCore;debug;E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\mkspecs\win32-msvc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>-Zc:rvalueCast -Zc:inline -Zc:strictStrings -Zc:throwingNew -Zc:referenceBinding -Zc:__cplusplus -w34100 -w34189 -w44996 -w44456 -w44457 -w44458 %(AdditionalOptions)</AdditionalOptions>
+      <AssemblerListingLocation>debug\</AssemblerListingLocation>
+      <BrowseInformation>false</BrowseInformation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4577;4467;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ObjectFileName>debug\</ObjectFileName>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_WINDOWS;UNICODE;_UNICODE;WIN32;_ENABLE_EXTENDED_ALIGNED_STORAGE;WIN64;QT_DISABLE_DEPRECATED_BEFORE=0x000000;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessToFile>false</PreprocessToFile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TreatWChar_tAsBuiltInType>true</TreatWChar_tAsBuiltInType>
+      <WarningLevel>Level3</WarningLevel>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5OpenGL_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5Widgets_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5Gui_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5Xml_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5XmlPatterns_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5Network_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5Script_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\Qt5Core_condad.lib";"E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\lib\qtmain_condad.lib";%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>"/MANIFESTDEPENDENCY:type='win32' name='Microsoft.Windows.Common-Controls' version='6.0.0.0' publicKeyToken='6595b64144ccf1df' language='*' processorArchitecture='*'" %(AdditionalOptions)</AdditionalOptions>
+      <DataExecutionPrevention>true</DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreImportLibrary>true</IgnoreImportLibrary>
+      <OutputFile>$(OutDir)\meshlab.exe</OutputFile>
+      <RandomizedBaseAddress>true</RandomizedBaseAddress>
+      <SubSystem>Windows</SubSystem>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+    </Link>
+    <Midl>
+      <DefaultCharType>Unsigned</DefaultCharType>
+      <EnableErrorChecks>None</EnableErrorChecks>
+      <WarningLevel>0</WarningLevel>
+    </Midl>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_WINDOWS;UNICODE;_UNICODE;WIN32;_ENABLE_EXTENDED_ALIGNED_STORAGE;WIN64;QT_DISABLE_DEPRECATED_BEFORE=0x000000;NOMINMAX;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <QtMoc>
+      <CompilerFlavor>msvc</CompilerFlavor>
+      <Include>./$(Configuration)/moc_predefs.h</Include>
+      <ExecutionDescription>Moc'ing %(Identity)...</ExecutionDescription>
+      <DynamicSource>output</DynamicSource>
+      <QtMocDir>$(Configuration)</QtMocDir>
+      <QtMocFileName>moc_%(Filename).cpp</QtMocFileName>
+    </QtMoc>
+    <QtRcc>
+      <InitFuncName>meshlab</InitFuncName>
+      <Compression>default</Compression>
+      <ExecutionDescription>Rcc'ing %(Identity)...</ExecutionDescription>
+      <QtRccDir>$(Configuration)</QtRccDir>
+      <QtRccFileName>qrc_%(Filename).cpp</QtRccFileName>
+    </QtRcc>
+    <QtUic>
+      <ExecutionDescription>Uic'ing %(Identity)...</ExecutionDescription>
+      <QtUicDir>$(ProjectDir)</QtUicDir>
+      <QtUicFileName>ui_%(Filename).h</QtUicFileName>
+    </QtUic>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\vcglib\wrap\gui\trackball.cpp" />
+    <ClCompile Include="..\..\..\vcglib\wrap\gui\trackmode.cpp" />
+    <ClCompile Include="additionalgui.cpp" />
+    <ClCompile Include="changetexturename.cpp" />
+    <ClCompile Include="customDialog.cpp" />
+    <ClCompile Include="filterScriptDialog.cpp" />
+    <ClCompile Include="filterthread.cpp" />
+    <ClCompile Include="glarea.cpp" />
+    <ClCompile Include="glarea_setting.cpp" />
+    <ClCompile Include="layerDialog.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="mainwindow_Init.cpp" />
+    <ClCompile Include="mainwindow_RunTime.cpp" />
+    <ClCompile Include="multiViewer_Container.cpp" />
+    <ClCompile Include="plugindialog.cpp" />
+    <ClCompile Include="rendermodeactions.cpp" />
+    <ClCompile Include="saveSnapshotDialog.cpp" />
+    <ClCompile Include="savemaskexporter.cpp" />
+    <ClCompile Include="stdpardialog.cpp" />
+    <ClCompile Include="xmlgeneratorgui.cpp" />
+    <ClCompile Include="xmlstdpardialog.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="additionalgui.h" />
+    <QtMoc Include="changetexturename.h" />
+    <QtMoc Include="customDialog.h" />
+    <QtMoc Include="filterScriptDialog.h" />
+    <QtMoc Include="filterthread.h" />
+    <QtMoc Include="glarea.h" />
+    <ClInclude Include="..\..\..\vcglib\wrap\gl\trimesh.h" />
+    <ClInclude Include="..\..\..\vcglib\wrap\gui\trackball.h" />
+    <ClInclude Include="..\..\..\vcglib\wrap\gui\trackmode.h" />
+    <ClInclude Include="glarea_setting.h" />
+    <QtMoc Include="..\common\interfaces.h" />
+    <QtMoc Include="layerDialog.h" />
+    <QtMoc Include="mainwindow.h" />
+    <QtMoc Include="multiViewer_Container.h" />
+    <QtMoc Include="plugindialog.h" />
+    <QtMoc Include="rendermodeactions.h" />
+    <QtMoc Include="saveSnapshotDialog.h" />
+    <QtMoc Include="savemaskexporter.h" />
+    <ClInclude Include="snapshotsetting.h" />
+    <QtMoc Include="stdpardialog.h" />
+    <QtMoc Include="xmlgeneratorgui.h" />
+    <QtMoc Include="xmlstdpardialog.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="debug\moc_predefs.h.cbt">
+      <FileType>Document</FileType>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\mkspecs\features\data\dummy.cpp;%(AdditionalInputs)</AdditionalInputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">cl -Bx"$(QTDIR)\bin\qmake.exe" -nologo -Zc:wchar_t -FS -Zc:rvalueCast -Zc:inline -Zc:strictStrings -Zc:throwingNew -Zc:referenceBinding -Zc:__cplusplus -Zi -MDd -EHsc -W3 -w34100 -w34189 -w44996 -w44456 -w44457 -w44458 -wd4577 -wd4467 -E "E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\mkspecs\features\data\dummy.cpp" 2&gt;NUL &gt;debug\moc_predefs.h</Command>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Generate moc_predefs.h</Message>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">debug\moc_predefs.h;%(Outputs)</Outputs>
+    </CustomBuild>
+    <CustomBuild Include="release\moc_predefs.h.cbt">
+      <FileType>Document</FileType>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\mkspecs\features\data\dummy.cpp;%(AdditionalInputs)</AdditionalInputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">cl -Bx"$(QTDIR)\bin\qmake.exe" -nologo -Zc:wchar_t -FS -Zc:rvalueCast -Zc:inline -Zc:strictStrings -Zc:throwingNew -Zc:referenceBinding -Zc:__cplusplus -O2 -MD -EHsc -W3 -w34100 -w34189 -w44996 -w44456 -w44457 -w44458 -wd4577 -wd4467 -E "E:\Advanced_Programming_Softwares\Visual Studio Shared\Qt\Library\mkspecs\features\data\dummy.cpp" 2&gt;NUL &gt;release\moc_predefs.h</Command>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Generate moc_predefs.h</Message>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">release\moc_predefs.h;%(Outputs)</Outputs>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <QtUic Include="ui\aboutDialog.ui" />
+    <QtUic Include="ui\congratsDialog.ui" />
+    <QtUic Include="ui\customDialog.ui" />
+    <QtUic Include="ui\filterScriptDialog.ui" />
+    <QtUic Include="ui\filtercreatortab.ui" />
+    <QtUic Include="ui\filtergui.ui" />
+    <QtUic Include="ui\layerDialog.ui" />
+    <QtUic Include="ui\renametexture.ui" />
+    <QtUic Include="ui\savemaskexporter.ui" />
+    <QtUic Include="ui\savesnapshotDialog.ui" />
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="meshlab.qrc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="meshlab.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>
